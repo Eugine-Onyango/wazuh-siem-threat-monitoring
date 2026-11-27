@@ -1,0 +1,8 @@
+<!-- Wazuh Manager Active Response Snippet (/var/ossec/etc/ossec.conf) -->
+<!-- Automatically blocks any IP that triggers SSH Brute-Force Rule 5763 for 180 seconds -->
+<active-response>
+  <command>firewall-drop</command>
+  <location>local</location>
+  <rules_id>5763</rules_id>
+  <timeout>180</timeout>
+</active-response>

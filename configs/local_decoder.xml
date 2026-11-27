@@ -1,0 +1,15 @@
+<!-- Custom Decoder for Ubuntu 24.04 UFW Firewall Logs via systemd-journald -->
+<decoder name="ufw-journald">
+  <parent>kernel</parent>
+  <type>firewall</type>
+  <prematch>^[UFW \w+] IN=</prematch>
+  <regex>^[(UFW \w+)] \.+ SRC=(\S+) DST=(\S+) \.+ PROTO=(\w+) </regex>
+  <order>action,srcip,dstip,protocol</order>
+</decoder>
+
+<decoder name="ufw-journald">
+  <parent>kernel</parent>
+  <type>firewall</type>
+  <regex offset="after_regex">^SPT=(\d+) DPT=(\d+) </regex>
+  <order>srcport,dstport</order>
+</decoder>

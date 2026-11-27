@@ -1,0 +1,17 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Keep personal study notes & interview prep local-only (never pushed to public GitHub)
+notes/
+
+# Never commit secrets or large VM disk images
+*.ova
+*.vdi
+*.vmdk
+*.iso
+.env
+*.pem
+*.key
